@@ -1,0 +1,17 @@
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: #10201B; color: #F1F5F2;
+  font: 17px/1.75 -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+  word-break: keep-all; overflow-wrap: anywhere;
+}
+main { max-width: 680px; margin: 0 auto; padding: 56px 20px 72px; }
+h1 { font-size: 32px; line-height: 1.35; margin: 0 0 12px; }
+h2 { font-size: 20px; line-height: 1.45; margin: 40px 0 10px; }
+p { margin: 0 0 14px; }
+.lead, footer { color: #BFD0C7; }
+ul, ol { margin: 0 0 14px; padding-left: 22px; }
+li { margin-bottom: 8px; }
+a { color: #F2C230; }
+a:focus-visible { outline: 2px solid #F2C230; outline-offset: 3px; }
+footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid #2B473C; font-size: 15px; }
